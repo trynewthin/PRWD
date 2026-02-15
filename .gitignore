@@ -1,0 +1,28 @@
+# ═══ Go build ═══
+/prwd
+/prwd.exe
+
+# ═══ Runtime data ═══
+*.db
+*.db-shm
+*.db-wal
+
+# ═══ IDE ═══
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ═══ OS ═══
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ═══ Agent runtime ═══
+.agent/
+
+# ═══ Skills：放行三端二进制 ═══
+!skills/windows/prwd/prwd.exe
+!skills/linux/prwd/prwd
+!skills/darwin/prwd/prwd
